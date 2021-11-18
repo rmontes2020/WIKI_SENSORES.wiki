@@ -26,6 +26,11 @@ Para los otros dos tipos de programas, no surgen problemas.
 
 El objetivo de esta práctica es obtener la velocidad angular (en rpm) del encoder incremental que construiremos mediante un optointerruptor y un disco con muescas que fabricaremos de forma casera.
 
-Es de vital importancia realizar un divisor de voltaje, debido a que los GPIO input funcionan a 3,3 voltios, y sin este divisor, les llegaría 5 voltios, y se quemaria la placa. Para realizar este divisor, hemos utilizado las 3 resistencias de 10K, conectadas en serie.
+Es de vital importancia realizar un divisor de voltaje, debido a que los GPIO input funcionan a 3,3 voltios, y sin este divisor, les llegaría 5 voltios, y se quemaría la placa. Para realizar este divisor, hemos utilizado las 3 resistencias de 10K, conectadas en serie.
 
+El programa es muy sencillo, consiste en medir las veces que el sensor detecta una muesca en el disco casero durante 10 segundos, y sabiendo el número de muescas que tiene en una vuelta, multiplicar el número detectado por seis (10*6 = 60 segundos = 1 minuto), y dividir entre el número de muescas de una vuelta completa, en mi caso 17.
+
+Se utiliza el método sin interrupciones, decisión explicada detenidamente en el readme de la práctica.
+
+[Vídeo funcionamiento](https://urjc-my.sharepoint.com/:v:/g/personal/r_montes_2020_alumnos_urjc_es/EWoSdlLW2PRApaEJGG1jNvoBnfVnvz07UTc6DPZE9XXnuw?e=CZxtoa)
 
