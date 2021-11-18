@@ -21,3 +21,11 @@ De está forma puedes crear el número de hilos que quieras, pero a la hora de r
 Debido a estos errores, solo queda una solución, utilizar dos programas distintos, uno para cada pulsador, con sus hilos correspondientes y ejecutarlos desde dos terminales distintos, de esta forma nos aseguramos de que corren por separado, por lo que cada uno tendrá su propio testigo.
 
 Para los otros dos tipos de programas, no surgen problemas.
+
+## Práctica 5
+
+El objetivo de esta práctica es obtener la velocidad angular (en rpm) del encoder incremental que construiremos mediante un optointerruptor y un disco con muescas que fabricaremos de forma casera.
+
+Es de vital importancia realizar un divisor de voltaje, debido a que los GPIO input funcionan a 3,3 voltios, y sin este divisor, les llegaría 5 voltios, y se quemaria la placa. Para realizar este divisor, hemos utilizado las 3 resistencias de 10K, conectadas en serie.
+
+
